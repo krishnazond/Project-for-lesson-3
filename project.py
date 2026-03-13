@@ -1,8 +1,8 @@
 # Take input from the user
-word = input("congratulations")
+word = input("enter any word")
 
 # Convert the string to upper case
-upper_word = str.upper("congratulations")
+upper_word = str.upper(word)
 
 # Print the result
-print("congratulations", upper_word)
+print(word, upper_word)
